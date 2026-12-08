@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -112,6 +113,16 @@ export default {
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    submittedOrders: {
+      title: '発注済み注文',
+      description: '補充発注タブから発注された注文',
+      empty: '発注済みの補充注文はまだありません。',
+      submittedDate: '発注日',
+      totalCost: '合計金額',
+      leadTime: 'リードタイム',
+      days: '{count}日',
+      expectedDelivery: '予定配達日'
+    },
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -185,6 +196,37 @@ export default {
       change: '変化',
       trend: 'トレンド',
       period: '期間'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予算を設定し、予測需要の高い品目を補充します',
+    budget: '利用可能な予算',
+    plannedSpend: '発注予定額',
+    remaining: '残り予算',
+    selectedItems: '選択品目',
+    recommendations: '推奨補充品目',
+    recommendationHint: '需要が増加し成長率の高い品目から順に、予算の範囲内で各品目の30日分を発注します。',
+    recommended: '推奨',
+    exceedsBudget: '残り予算を超えています',
+    placeOrder: '発注する',
+    placingOrder: '発注中...',
+    noItemsSelected: '発注するには品目を1つ以上選択してください',
+    orderPlaced: '注文 {orderNumber} を発注しました。{days}日後に配達予定です。',
+    viewOrders: '注文で確認',
+    orderFailed: '発注に失敗しました: {message}',
+    days: '{count}日',
+    table: {
+      select: '選択',
+      sku: 'SKU',
+      itemName: '品目名',
+      trend: 'トレンド',
+      quantity: '数量（30日分）',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
     }
   },
 
